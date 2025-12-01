@@ -1,0 +1,8 @@
+this is first file that belongs to the git class 1
+
+will learn 
+git add - working area to staging area 
+
+git commit - staging area to local repository
+
+git push - local repository to the remote repository
