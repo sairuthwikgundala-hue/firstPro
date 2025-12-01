@@ -1,0 +1,2 @@
+here will learn about the branches that are part of the git 
+will also learn how the conflicts can be handled thorugh the merge issues
